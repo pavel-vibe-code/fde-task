@@ -1,0 +1,19 @@
+# Build context is the repo root. Keep it small and never ship build/host cruft.
+# node_modules is rebuilt in-image via `npm ci`; dist is recompiled by tsc.
+**/node_modules
+**/dist
+
+# VCS / tooling / docs — not needed in the image.
+.git
+.gitignore
+.dockerignore
+Dockerfile
+**/*.md
+docs
+.claude
+
+# Editor / OS noise.
+.DS_Store
+**/*.log
+.env
+.env.*
