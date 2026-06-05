@@ -80,6 +80,7 @@ deploy is a new immutable revision; traffic is shifted, never mutated in place.
 
 ## The 11pm fix story
 
+Command-level steps the on-call FDE follows: [`docs/runbook-fde.md`](docs/runbook-fde.md).
 Ship fast **and** safely:
 
 - **Immutable, versioned images** (tag = git SHA) → every deploy is a new Cloud
